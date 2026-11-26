@@ -97,17 +97,30 @@ function showLogin() {
 }
 
 // ── Dialog ────────────────────────────────────────────────────
-function showDialog(message, onYes) {
+function showDialog(message, onYes, opts) {
   var overlay = document.getElementById('dialog-overlay');
+  var yesBtn = document.getElementById('dialog-yes');
+  var noBtn = document.getElementById('dialog-no');
+  opts = opts || {};
   document.getElementById('dialog-message').textContent = message;
   dialogCallback = onYes;
+  yesBtn.textContent = opts.yesText || 'S\u00ed';
+  noBtn.textContent = opts.noText || 'No';
+  noBtn.style.display = opts.hideNo ? 'none' : '';
   overlay.removeAttribute('hidden');
 }
 
 function closeDialog(confirm) {
-  document.getElementById('dialog-overlay').setAttribute('hidden', '');
-  if (confirm && dialogCallback) dialogCallback();
+  var overlay = document.getElementById('dialog-overlay');
+  var yesBtn = document.getElementById('dialog-yes');
+  var noBtn = document.getElementById('dialog-no');
+  var cb = dialogCallback;
+  overlay.setAttribute('hidden', '');
   dialogCallback = null;
+  yesBtn.textContent = 'S\u00ed';
+  noBtn.textContent = 'No';
+  noBtn.style.display = '';
+  if (confirm && cb) cb();
 }
 
 // ── Window Management ─────────────────────────────────────────
@@ -454,9 +467,7 @@ function initDesktop() {
       trashClicks++;
       setTimeout(function () {
         if (trashClicks >= 2) {
-          showDialog('La Papelera de reciclaje est\u00e1 vac\u00eda.', null);
-          document.getElementById('dialog-yes').textContent = 'OK';
-          document.getElementById('dialog-no').style.display = 'none';
+          showDialog('La Papelera de reciclaje est\u00e1 vac\u00eda.', null, { yesText: 'OK', hideNo: true });
         }
         trashClicks = 0;
       }, 260);
