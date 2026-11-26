@@ -326,6 +326,10 @@
   flex-direction: column;
 }
 
+.main-window:not([data-maximized="true"]) {
+  max-height: calc(100vh - 58px);
+}
+
 .main-window > .window-body {
   flex: 1;
   min-height: 0;
