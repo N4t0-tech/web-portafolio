@@ -68,5 +68,5 @@ npx live-server
 
 ## Autor
 
-**Renato Campos** — Tecnólogo en Telecomunicaciones
-[github.com/N4t0-tech](https://github.com/N4t0-tech)
+**Renato Campos** — Tecnólogo en Telecomunicaciones  
+[github.com/N4t0-tech](https://github.com/N4t0-tech) · [asciiforager.itch.io](https://asciiforager.itch.io/)
