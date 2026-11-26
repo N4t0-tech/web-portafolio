@@ -1,4 +1,22 @@
-fieldset p {
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.services-grid fieldset p,
+.services-grid fieldset li {
   margin: 4px 0;
-  font-size: 13px;
+  font-size: 12px;
+}
+
+.services-grid .tree-view {
+  margin: 4px 0;
+}
+
+@media (max-width: 640px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
 }
