@@ -240,15 +240,17 @@
         <div class="blog-main">
 
           <div id="tab-inicio" role="tabpanel">
-            <div class="blog-post">
-              <p class="blog-post-date">Publicado el 20 de Marzo, 2026 | Categor&#237;a: Personal</p>
-              <p class="blog-post-title">&#9733; &#161;Bienvenidos a mi blog! &#9733;</p>
-              <div class="blog-post-body">
-                <p>&#161;Hola a todos! Soy Renato y este es mi espacio en internet donde comparto mis proyectos, pensamientos y aventuras en el mundo de la tecnolog&#237;a.</p>
-                <p>Actualmente estudio para ser Ingeniero en Telecomunicaciones. En mi tiempo libre disfruto programar, dise&#241;ar webs y jugar videojuegos indie.</p>
-                <p>Si quieres saber m&#225;s sobre m&#237;, echa un vistazo a las otras pesta&#241;as. &#161;Y no olvides visitar mis proyectos!</p>
+            <div data-blog-posts>
+              <div class="blog-post">
+                <p class="blog-post-date">Publicado el 20 de Marzo, 2026 | Categor&#237;a: Personal</p>
+                <p class="blog-post-title">&#9733; &#161;Bienvenidos a mi blog! &#9733;</p>
+                <div class="blog-post-body">
+                  <p>&#161;Hola a todos! Soy Renato y este es mi espacio en internet donde comparto mis proyectos, pensamientos y aventuras en el mundo de la tecnolog&#237;a.</p>
+                  <p>Actualmente estudio para ser Ingeniero en Telecomunicaciones. En mi tiempo libre disfruto programar, dise&#241;ar webs y jugar videojuegos indie.</p>
+                  <p>Si quieres saber m&#225;s sobre m&#237;, echa un vistazo a las otras pesta&#241;as. &#161;Y no olvides visitar mis proyectos!</p>
+                </div>
+                <p class="blog-post-footer">&#128172; Comentarios (0) &nbsp;|&nbsp; &#128065; Vistas: 42</p>
               </div>
-              <p class="blog-post-footer">&#128172; Comentarios (0) &nbsp;|&nbsp; &#128065; Vistas: 42</p>
             </div>
           </div>
 
@@ -356,9 +358,14 @@
           </fieldset>
           <fieldset class="sidebar-widget">
             <legend>&#128197; Archivo</legend>
-            <ul>
-              <li><a href="#">Marzo 2026 (1)</a></li>
+            <ul data-blog-archive>
+              <li><a href="https://github.com/N4t0-tech/web-portafolio/issues?q=label%3Ablog" target="_blank" rel="noopener noreferrer">Ver publicaciones</a></li>
             </ul>
+          </fieldset>
+          <fieldset class="sidebar-widget">
+            <legend>&#128221; Publicar</legend>
+            <p><a href="https://github.com/N4t0-tech/web-portafolio/issues/new?labels=blog&title=Nuevo+post" target="_blank" rel="noopener noreferrer">Nuevo post desde GitHub</a></p>
+            <p style="font-size:10px;color:#555;">Crea un Issue con la etiqueta <b>blog</b> y aparecer&#225; aqu&#237;.</p>
           </fieldset>
           <fieldset class="sidebar-widget">
             <legend>&#127925; Escuchando</legend>
@@ -481,6 +488,7 @@
   <div class="taskbar-clock" id="taskbar-clock"></div>
 </div>
 
+<script src="js/blog.js"></script>
 <script src="js/desktop.js"></script>
 </body>
 </html>

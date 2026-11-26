@@ -57,6 +57,10 @@
   margin: 0 0 6px;
 }
 
+.blog-post-body a {
+  color: #000080;
+}
+
 .blog-post-footer {
   font-size: 10px;
   color: #808080;
